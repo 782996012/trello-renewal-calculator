@@ -21,4 +21,4 @@ If Support needs all four seats for the full year, a switch to annual billing at
 - Confirm the list of projects that actually ended. Keep active collaborators on every board they need.
 - Verify the price shown in billing before making any changes. This comparison is an annualized scenario, not a forecast of the exact amount paid during calendar year 2027.
 
-[Calculate a scenario](https://782996012.github.io/trello-renewal-calculator/) · [Price notice](https://support.atlassian.com/trello/docs/trello-pricing-changes/)
+[Download the calculator](https://github.com/782996012/trello-renewal-calculator/releases/download/v1.0.0/Seatcheck.html) · [Price notice](https://support.atlassian.com/trello/docs/trello-pricing-changes/)

@@ -1,6 +1,6 @@
 # Seatcheck · Trello renewal calculator
 
-**[Try the free calculator](https://782996012.github.io/trello-renewal-calculator/)** · [View a sample workspace review](sample.md) · [Ask about customization](https://github.com/782996012/trello-renewal-calculator/issues/new?template=custom-report.md)
+**[Download the free calculator](https://github.com/782996012/trello-renewal-calculator/releases/download/v1.0.0/Seatcheck.html)** · [View a sample workspace review](sample.md) · [Ask about customization](https://github.com/782996012/trello-renewal-calculator/issues/new?template=custom-report.md)
 
 What would it take to keep your Trello bill flat in 2027? Enter the number of members and guests in one workspace to compare the old and new US list prices. Test a seat change before touching anyone’s access. Export the numbers as CSV or print a one-page summary.
 
@@ -30,7 +30,7 @@ Amounts are per paid seat in USD. Individual quotes, discounts, changes during a
 
 ## Use it offline
 
-Download the repository ZIP, extract it and open docs/index.html. All calculations run locally. The calculator makes no network requests for your inputs, uses no analytics scripts and requires no API keys. GitHub hosts the public page. You can run the tests with Node.js using the command below.
+Open the downloaded Seatcheck.html in a browser. For the multi-workspace example, [download the sample report and CSV](https://github.com/782996012/trello-renewal-calculator/releases/download/v1.0.0/Seatcheck-example.zip) and extract both files. All calculations run locally. The calculator makes no network requests for your inputs, uses no analytics scripts and requires no API keys. GitHub hosts the public page. You can run the tests with Node.js using the command below.
 
 ~~~sh
 node test.cjs
